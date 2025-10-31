@@ -1,0 +1,66 @@
+body {
+font-family: Arial, sans-serif;
+}
+
+
+
+h1, h2 {
+color: rgb(52, 166, 204);
+font-size: 35px;
+}
+
+
+
+nav ul {
+list-style: none;
+display: flex;
+
+ font-weight: 600;
+;  display: flex;
+    height: 70px;
+    background-color: rgba(28, 126, 255, 0.986);
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    ; 
+    color: white;
+    text-decoration: none;
+ padding: -10px;
+}
+
+
+nav a {
+text-decoration: none;
+color: white;
+}
+
+
+
+p.izq {
+text-align: left;
+border: 2px solid black;
+}
+p.der {
+text-align: right;
+border: 3px double red;
+}
+p.cen {
+text-align: center;
+border: 2px dashed green;
+}
+
+
+button {
+padding: 10px;
+margin: 5px;
+font-size: 16px;
+}
+
+marquee {
+ font-size: 20px;
+}
+
+th {
+background-color: rgb(28, 126, 255);
+color: white;
+}

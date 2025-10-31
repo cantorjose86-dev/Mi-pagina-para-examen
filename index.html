@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<head>
+    <title>Mi pagina de examen</title>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background-color: white;
+        }
+ button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+
+        .inline-box {
+            display: inline-block;
+            width: 420px;
+            padding: 12px;
+            border: 1px solid #000000;
+            background: #fff;
+        }
+     table {
+                margin-left: 475;
+                margin-right: 200;
+                border-collapse: collapse;
+                width: 50%;
+     }
+    </style>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Página Web</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#pasatiempos">Pasatiempos</a></li>
+<li><a href="#virtudes">Virtudes</a></li>
+<li><a href="#defectos">Defectos</a></li>
+</ul>
+</nav>
+
+<section id="inicio">
+<h1>Instituto Nacional Albert Camus</h1>
+<h2>Jose David Cantor Calderon "2-7"</h2>
+<img src="yo.png" alt="Mi foto" width="200">
+
+
+<h2>Profesiones que me gustaría estudiar</h2>
+
+<ol>
+<li>Arquitectura</li>
+<p>La arquitectura es el arte y la técnica de diseñar y construir edificios y espacios públicos, combinando funcionalidad, estética y estructura para satisfacer las necesidades humanas. Se considera una de las bellas artes y un reflejo de las transformaciones culturales y tecnológicas de una civilización, basándose en principios como la belleza, la firmeza y la utilidad. </p>
+<img src="arquitectura.png" width="350">
+<li>Economia</li>
+<p>La economía es una ciencia social que estudia cómo las sociedades utilizan recursos escasos para producir bienes y servicios y distribuirlos entre sus miembros. Analiza la toma de decisiones de individuos, empresas y gobiernos, así como la interacción en mercados y el impacto de políticas económicas en variables como el crecimiento, la inflación y el empleo. </p>
+<img src="economia.png" width="350">
+<li>Ingenieria industrial</li>
+<p>La ingeniería industrial es una rama de la ingeniería que se enfoca en optimizar procesos, sistemas y organizaciones para mejorar la eficiencia, productividad y calidad. Combina conocimientos de matemáticas, ciencias sociales y gestión para diseñar, analizar y mejorar sistemas integrados de personas, materiales, información y energía en diversos sectores industriales. </p>
+<img src="ingenieria.png" width="350">
+<li>Gastronomia</li>
+<p>La gastronomía es el estudio y la práctica de la preparación, presentación y consumo de alimentos y bebidas. Abarca aspectos culturales, históricos y científicos relacionados con la cocina, incluyendo técnicas culinarias, ingredientes, tradiciones culinarias y la influencia de la alimentación en la salud y el bienestar. </p>       
+<img src="gastronomia.png" width="350">
+<li>Astronomia</li>
+<p>La astronomía es la ciencia que estudia los cuerpos celestes, como estrellas, planetas, galaxias y el universo en su conjunto. Se basa en la observación y el análisis de fenómenos astronómicos para comprender su origen, evolución y las leyes físicas que rigen el cosmos. </p>
+<img src="astronomia.png" width="350">
+</ol>
+
+
+<h2>Universidades donde me gustaría estudiar</h2>
+<!-- Lista desordenada -->
+<ul>
+<li>Universidad de el salvador</li>
+<img src="universidad de el salvador.png" width="350">
+<li>Universidad Tecnologica</li>
+<img src="universidad tecnologica.png" width="350">
+<li>universidad centroamericana</li>
+<img src="universidad centroamericana josé simeón cañas.png" width="350">
+<li>Harvard</li>
+<img src="harvard.png" width="350">
+<li>Standford</li>
+<img src="standford.png" width="350">
+</ul>
+</section>
+
+<section id="pasatiempos">
+<h2>Pasatiempos</h2>
+<p class="inline-box">Mis pasatiempos son pocos pero bastante marcados por ejemplo, mi pasatiempo favorito es jugar videojuegos, es lo que mas hago, mi segundo pasatiempo favorito es dibujar, ya que la carrear principal que escogi es de diseñar ya sea digital o a mano me servira este pasatiempo </p>
+<img src="videojuegos.png" width="200">
+<img src="dibujo.png" width="200">
+</section>
+
+<section id="virtudes">
+<h2>Virtudes</h2>
+<p class="inline-box">Mis virtudes son que primero, soy bastante comprensivo y se como ponerme en los zapatos del otro, tambien soy alguien que ayuda cuando la gente de verdad lo necesita, se muchas cosas y puedo seguir instrucciones con claridad lo que me facilita materias como las matematicas, tambien soy alguien determinado que cuando de verdad quiere hacer algo dara todo para que se cumpla y con los mejores resultados</p>
+<img src="vistudes.png" width="200">
+</section>
+
+<section id="defectos">
+<h2>Defectos</h2>
+<p class="inline-box">Mis defectos al igual que mis virtudes son parte importante de quien soy. Uno de mis principales defectos es que soy alguien muy impaciente que se desespera facil, tambien soy vastante irritable cuando algo no sale como esperaba, a veces juzgo a la gente y tambien me cuesta bastante expresar lo que opino.</p>
+<img src="defectos.png" width="200">
+</section>
+
+<center>
+<button onclick="cambiarColor()">Cambiar color</button>
+</center>
+<script>
+    function cambiarColor() {
+               const randomColor = "#" + Math.floor(Math.random() * 16777215).toString(16);
+    document.body.style.backgroundColor = randomColor;
+        }
+</script>
+
+    <section>
+        <center>
+<h2>Poema: Un Rancho y un Lucero</h2>
+<p class="izq">¡Un día —primero Dios!_
+    has e quererme un poquito.
+yo levantare el ranchito
+enque viviamos los dos </p>
+<p class="der">¿Qué más pedir? Con tu amor,
+    mi rancho, un arbol, un perro
+y enfrente el cielo y el cerro 
+y el cafetalino en flor...</p>
+<p class="cen">Y entre aroma de saucos 
+    un zenzontle que cantara
+    y una poza que copiara
+    pajritos y bejucos.
+</p>
+<p class="izq">Lo que los pobres querems,
+    lo que los pobres amamos,
+    eso que tanto adoramos
+    porque es lo que no tenemos...
+</p>
+<p class="der">con solo eso, vida mia,
+    con solo eso 
+con mi verso, con tu beso,
+ lo demas nos sobraria
+</p>
+<p class="cen">Porque no hay nada mejor
+    que un monte, un rancho, un Lucero
+    cuando se tiene un "te quiero"
+    y huele a sendas en flor
+</p>
+        </center>
+</section>
+
+<center>
+    <button onclick="window.location.href='https://google.com'">Google</button>
+<button onclick="window.location.href='https://mined.gob.sv'">Mined</button>
+<button onclick="window.location.href='https://inac.edu.sv'">INAC</button>
+</center>
+
+<center>
+<h2>Cantante</h2>
+<audio controls src="adele.mp3"></audio>
+<video controls width="300" src="adele.mp4"></video>
+</center>
+
+<marquee>Jose David Cantor Calderon</marquee>
+
+<center>
+<table border="1">
+<tr><th>Futbol</th><th>Deporte 2</th><th>Baloncesto</th></tr>
+<tr><td>Juego entre dos equipos de once jugadores cada uno, cuyo objetivo es hacer entrar en la portería contraria un balón que no puede ser tocado con las manos ni con los brazos, salvo por el portero en su área de meta. balompié, balón.</td><td>El voleibol es un deporte que se juega en equipos de seis personas. Los equipos están separados por una gran red. El objetivo del juego es mantener la pelota en el aire usando cualquier parte del cuerpo, con un máximo de tres golpes por equipo antes de pasarla al otro lado de la red.</td><td>El baloncesto​, también conocido como básquetbol, basquetbol o simplemente básquet, ​ es un deporte de equipo, jugado entre dos equipos de cinco jugadores cada uno en cuatro períodos de cuartos de diez minutos cada uno, ​ doce minutos cada cuarto en la NBA.</td></tr>
+<tr><td>Las primeras versiones del juego datan de hace 3.000 años.
+La Asociación de Fútbol de Inglaterra se fundó hace unos 150 años, lo que ayudó a estandarizar el juego. </td><td>Dimensiones del campo: 18 metros de largo por 9 metros de ancho.
+Equipos: Seis jugadores por equipo, con 14 jugadores en total (incluyendo 2 líberos) en algunos equipos profesionales.
+Rotación: Los jugadores deben rotar una posición en el sentido de las agujas del reloj después de ganar el saque. </td><td>Equipos: Se juega con dos equipos de cinco jugadores.Objetivo: Anotar puntos lanzando un balón a través del aro del equipo contrario.Puntuación:Canasta: Cada canasta vale dos puntos, a menos que sea desde más allá de la línea de tres puntos, que vale tres.Tiros libres: Un tiro libre vale un punto y se otorga después de una falta.Movimiento del balón: Se puede avanzar botando el balón (driblar) o pasándolo a un compañero de equipo.Duración: Un partido tiene una duración de \(40\) minutos, divididos en cuatro cuartos de \(10\) minutos cada uno. </td></tr>
+</table>
+</center>
+</body>
+</html>
